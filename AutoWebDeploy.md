@@ -22,6 +22,10 @@ Then run with sudo ./AutoWebDeploy.sh
 <img width="702" height="270" alt="image" src="https://github.com/user-attachments/assets/1f306ff8-71ae-4b13-a924-01fb8bf1d60f" />
 
 
+**demo video **
+
+https://drive.google.com/file/d/1RRv8dZvkQ3ZbC-NeyYM6ejat1-01g05O/view?usp=sharing
+
 ⚠ Disclaimer
 
 Please do not blindly trust or run these scripts in production environments. I’m a beginner still learning Bash scripting, and this repository is a work in progress. I frequently update and revise these scripts — mistakes are possible, and things may break. Always review and test scripts in a safe environment before using them on real systems.
